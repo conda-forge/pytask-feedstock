@@ -1,5 +1,5 @@
 {% set name = "pytask" %}
-{% set version = "0.7.0" %}
+{% set version = "0.7.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pytask-{{ version }}.tar.gz
-  sha256: 4a9cf5452d8b50d92a3d429d9eb815688e89e21fb83de19012c90c7f019b661a
+  sha256: ded0f28062d5f63490d0a8fa65ddf64dd198b7bdd55cbd26b1a80ca48d1cdc9d
 
 build:
   noarch: python
